@@ -1,0 +1,9 @@
+Package: com.romik122.lineagesettings
+Name: LineageSettings
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: LineageOS-inspired visual theme for the iOS Settings app.
+Maintainer: Romik122
+Author: Romik122
+Section: Tweaks
+Depends: mobilesubstrate
